@@ -1,0 +1,118 @@
+{
+ "charts": [
+  {
+   "chart_name": "Three Months Sales Comparison",
+   "label": "Three Months Sales Comparison"
+  },
+  {
+   "chart_name": "Payment Mode",
+   "label": "Payment Mode"
+  }
+ ],
+ "content": "[{\"id\":\"-DEwLAutUO\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Opening Checklist\",\"col\":3}},{\"id\":\"WJBiYz9D-I\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Closing Checklist\",\"col\":3}},{\"id\":\"YXKOt7JINs\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Employee Sales\",\"col\":3}},{\"id\":\"fW-c1erXR6\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Appointment Slots\",\"col\":3}},{\"id\":\"bpUy4y8Zyd\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Sales Report\",\"col\":3}},{\"id\":\"oofJbKaY8c\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Services Sale\",\"col\":3}},{\"id\":\"U4zptlX9uO\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Payment Modes Report\",\"col\":3}},{\"id\":\"YAYlqVsEaU\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Payment Mode\",\"col\":3}},{\"id\":\"77tSmPBzRb\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Doctor Sales Therapy wise\",\"col\":3}},{\"id\":\"qW7Wna6Rjt\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Mode of Payments 5% gst\",\"col\":3}},{\"id\":\"G_lqeaFism\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Payment Mode\",\"col\":12}},{\"id\":\"vPoHD0AsqB\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Three Months Sales Comparison\",\"col\":12}}]",
+ "creation": "2023-10-16 17:28:46.399259",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "tool",
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "Branch Home",
+ "links": [],
+ "modified": "2026-03-14 19:42:08.971917",
+ "modified_by": "Administrator",
+ "module": "life_slimming",
+ "name": "Branch Home",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "Branch Sales Invoice"
+  },
+  {
+   "role": "Sales User"
+  },
+  {
+   "role": "Accounts User"
+  }
+ ],
+ "sequence_id": 31.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Mode of Payments 5% gst",
+   "link_to": "Mode of Payments 5%",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Opening Checklist",
+   "link_to": "Opening Checklist",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Appointment Slots",
+   "type": "URL",
+   "url": "https://portal.lifescc.com/frontend"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Doctor Sales Therapy wise",
+   "link_to": "Doctor Sales Therapy wise",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Payment Mode",
+   "link_to": "Payment Mode Groupby",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Sales Report",
+   "link_to": "Branch Wise Sales Report",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Employee Sales",
+   "link_to": "Employee Wise Sales",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Services Sale",
+   "link_to": "Service Wise Sales",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Closing Checklist",
+   "link_to": "Closing Checklist",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Payment Modes Report",
+   "link_to": "Lifescc Mode of Payments Report",
+   "type": "Report"
+  }
+ ],
+ "title": "Branch Home"
+}

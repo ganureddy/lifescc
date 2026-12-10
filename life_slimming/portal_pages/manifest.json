@@ -1,0 +1,231 @@
+{
+  "stores360": {
+    "route": "stores-360",
+    "source": "stores-360",
+    "modified": "2026-10-10 07:11:16.228701",
+    "aliases": [
+      "stores-360-testing-2"
+    ]
+  },
+  "tasks": {
+    "route": "task-management",
+    "source": "task-management",
+    "modified": "2026-10-23 18:31:49.975347"
+  },
+  "conv": {
+    "route": "branch-home-target",
+    "source": "branch-home-target",
+    "modified": "2026-08-18 19:42:50.920730"
+  },
+  "empsale": {
+    "route": "employee-sale-master-data",
+    "source": "employee-sale-master-data",
+    "modified": "2026-10-24 16:24:34.872232"
+  },
+  "salemaster": {
+    "route": "sales-master-data",
+    "source": "sales-master-data",
+    "modified": "2026-10-24 11:36:39.336128"
+  },
+  "audit": {
+    "route": "audit",
+    "source": "audit",
+    "modified": "2026-08-18 14:40:04.103719"
+  },
+  "bexp": {
+    "route": "branch-expenditure-entry",
+    "source": "branch-expenditure-entry",
+    "modified": "2026-10-24 16:14:16.959089"
+  },
+  "leads": {
+    "route": "CC-New-Dashboard-Bhuvan-oct2",
+    "source": "cc-new-dashboard-bhuvan-oct2",
+    "modified": "2026-10-03 20:26:30.330893"
+  },
+  "ccvisit": {
+    "route": "branch-visit-report",
+    "source": "branch-visit-report",
+    "modified": "2026-11-10 16:28:13.707140",
+    "aliases": [
+      "branch-visit-report-NEW-Bhuvan"
+    ]
+  },
+  "clireg": {
+    "route": "new-client-registration",
+    "source": "new-client-registration",
+    "modified": "2026-08-18 14:09:50.126561"
+  },
+  "cliinfo": {
+    "route": "client-info",
+    "source": "client-info",
+    "modified": "2026-10-24 17:02:56.013715"
+  },
+  "wlres": {
+    "route": "client-weight-loss-info",
+    "source": "client-weight-loss-info",
+    "modified": "2026-10-12 18:43:45.058975"
+  },
+  "discountaudit": {
+    "route": "life-audit-report",
+    "source": "life-audit-report",
+    "modified": "2026-09-28 14:58:06.576708"
+  },
+  "appt": {
+    "route": "appointment-shedular",
+    "source": "appointment-shedular",
+    "modified": "2026-10-21 03:15:36.579857"
+  },
+  "accounts": {
+    "route": "accounts-command-center",
+    "source": "accounts-command-center",
+    "modified": "2026-08-20 23:57:51.482100"
+  },
+  "pendbal": {
+    "route": "pending-balances-updates",
+    "source": "pending-balances-updates",
+    "modified": "2026-09-18 00:15:57.994469"
+  },
+  "payables": {
+    "route": "payables-planner",
+    "source": "payables-planner",
+    "modified": "2026-08-18 19:30:14.767258"
+  },
+  "receivables": {
+    "route": "pending-balances-updates",
+    "source": "pending-balances-updates",
+    "modified": "2026-09-18 00:15:57.994469"
+  },
+  "assets": {
+    "route": "asset-master",
+    "source": "asset-master",
+    "modified": "2026-09-28 14:59:18.451262"
+  },
+  "pricelist": {
+    "route": "price-list",
+    "source": "price-list",
+    "modified": "2026-10-15 11:55:53.801642"
+  },
+  "stock": {
+    "route": "stock-dashboard",
+    "source": "stock-dashboard",
+    "modified": "2026-10-16 15:51:47.242574"
+  },
+  "approvals": {
+    "route": "approvals-report",
+    "source": "approvals-report",
+    "modified": "2026-10-23 00:30:09.456859"
+  },
+  "documents": {
+    "route": "Documents",
+    "source": "v",
+    "modified": "2026-09-26 19:47:59.831357"
+  },
+  "employees": {
+    "route": "hrms-dashboard---copy",
+    "source": "hrms-dashboard---copy",
+    "modified": "2026-10-15 14:19:24.773126"
+  },
+  "attend": {
+    "route": "hrms-dashboard---copy",
+    "source": "hrms-dashboard---copy",
+    "modified": "2026-10-15 14:19:24.773126"
+  },
+  "payroll": {
+    "route": "hrms-dashboard---copy",
+    "source": "hrms-dashboard---copy",
+    "modified": "2026-10-15 14:19:24.773126"
+  },
+  "repmaster": {
+    "route": "life-master-report",
+    "source": "life-master-report",
+    "modified": "2026-08-12 15:48:08.178415"
+  },
+  "approvalsreport": {
+    "route": "approvals-report",
+    "source": "approvals-report",
+    "modified": "2026-10-23 00:30:09.456859"
+  },
+  "execdash": {
+    "route": "coo-dashboard",
+    "source": "coo-dashboard",
+    "modified": "2026-08-16 10:57:42.630222"
+  },
+  "mis": {
+    "route": "md-dashboard",
+    "source": "md-dashboard",
+    "modified": "2026-09-26 19:25:40.788081"
+  },
+  "clusterhome": {
+    "route": "cluster-head-dashboard",
+    "source": "cluster-head-dashboard",
+    "modified": "2026-10-23 18:31:37.395618"
+  },
+  "control": {
+    "route": "contols-command",
+    "source": "contols-command",
+    "modified": "2026-08-01 13:15:17.290029"
+  },
+  "hrpol": {
+    "route": "knowledge-centre",
+    "source": "knowledge-centre",
+    "modified": "2026-09-26 19:26:44.171691"
+  },
+  "knowledge": {
+    "route": "knowledge-centre",
+    "source": "knowledge-centre",
+    "modified": "2026-09-26 19:26:44.171691"
+  },
+  "riseprog": {
+    "route": "glp-programme",
+    "source": "glp-programme",
+    "modified": "2026-09-01 12:13:05.827427"
+  },
+  "service": {
+    "route": "operations-&-service-module",
+    "source": "operations-service-module",
+    "modified": "2026-10-22 11:51:43.327578"
+  },
+  "followup": {
+    "route": "followup-master",
+    "source": "followup-master",
+    "modified": "2026-10-24 16:33:16.156792"
+  },
+  "p2p": {
+    "route": "package-conversion-for-p2p",
+    "source": "package-conversion-for-p2p",
+    "modified": "2026-10-24 16:11:28.811429"
+  },
+  "c2c": {
+    "route": "package-conversion-C2C",
+    "source": "package-conversion-c2c",
+    "modified": "2026-10-20 12:48:18.262540"
+  },
+  "b2b": {
+    "route": "b2b-testing",
+    "source": "b2b-testing",
+    "modified": "2026-10-02 11:17:27.377758"
+  },
+  "bdash": {
+    "route": "branch-command-center",
+    "source": "branch-command-center",
+    "modified": "2026-10-23 18:40:55.584290"
+  },
+  "enrollment-register": {
+    "route": "client-info-Enrollment",
+    "source": "enrollment-register-testing",
+    "modified": "2026-10-24 16:33:15.967483",
+    "aliases": [
+      "enrollment-register-testing"
+    ]
+  },
+  "data-correction": {
+    "route": "data-correction",
+    "source": "data-correction",
+    "modified": "2026-09-20 18:53:46.496723"
+  },
+  "unjoined": {
+    "route": "unjoined-data",
+    "source": "unjoined-data",
+    "modified": "2026-10-13 12:35:17.628630"
+  }
+}

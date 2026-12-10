@@ -1,0 +1,668 @@
+{
+  "labels": {
+    "IT": "IT Admin",
+    "MD": "MD",
+    "CEO": "CEO",
+    "COO": "COO",
+    "C00": "C00",
+    "CGO": "CGO",
+    "CH": "Cluster Head",
+    "BM": "Branch Manager",
+    "AC": "Accounts",
+    "CC": "Call Centre",
+    "DR": "Doctor",
+    "FO": "Front Office",
+    "HR": "HR",
+    "Therapist": "Therapist",
+    "Dietitian": "Dietitian",
+    "STORES": "Stores"
+  },
+  "group_roles": {
+    "CEO": [
+      "MAIN",
+      "BRANCH HOME",
+      "CRM & CALL CENTRE",
+      "CLIENTS & CLINICAL",
+      "BILLING & ACCOUNTS",
+      "REPORTS & MIS",
+      "LIFE RISE"
+    ],
+    "COO": [
+      "MAIN",
+      "BRANCH HOME",
+      "CRM & CALL CENTRE",
+      "CLIENTS & CLINICAL",
+      "BILLING & ACCOUNTS",
+      "STOCK & PURCHASE",
+      "REPORTS & MIS",
+      "LIFE RISE"
+    ],
+    "CGO": [
+      "MAIN",
+      "BRANCH HOME",
+      "CRM & CALL CENTRE",
+      "CLIENTS & CLINICAL",
+      "BILLING & ACCOUNTS",
+      "REPORTS & MIS"
+    ],
+    "CH": [
+      "MAIN",
+      "BRANCH HOME",
+      "CRM & CALL CENTRE",
+      "CLIENTS & CLINICAL",
+      "REPORTS & MIS",
+      "LIFE RISE"
+    ],
+    "BM": [
+      "MAIN",
+      "BRANCH HOME",
+      "CLIENTS & CLINICAL",
+      "BILLING & ACCOUNTS",
+      "STOCK & PURCHASE",
+      "CRM & CALL CENTRE"
+    ],
+    "AC": [
+      "MAIN",
+      "BILLING & ACCOUNTS",
+      "STOCK & PURCHASE",
+      "REPORTS & MIS"
+    ],
+    "CC": [
+      "MAIN",
+      "CRM & CALL CENTRE",
+      "CLIENTS & CLINICAL"
+    ],
+    "DR": [
+      "MAIN",
+      "CLIENTS & CLINICAL"
+    ],
+    "Therapist": [
+      "MAIN",
+      "CLIENTS & CLINICAL",
+      "BILLING & ACCOUNTS"
+    ],
+    "Dietitian": [
+      "MAIN",
+      "CLIENTS & CLINICAL",
+      "BILLING & ACCOUNTS"
+    ],
+    "FO": [
+      "MAIN",
+      "CLIENTS & CLINICAL",
+      "BILLING & ACCOUNTS",
+      "CRM & CALL CENTRE"
+    ],
+    "HR": [
+      "MAIN",
+      "HR & PAYROLL",
+      "REPORTS & MIS"
+    ],
+    "STORES": [
+      "MAIN",
+      "STOCK & PURCHASE"
+    ],
+    "C00": [
+      "MAIN",
+      "BRANCH HOME",
+      "CRM & CALL CENTRE",
+      "CLIENTS & CLINICAL",
+      "BILLING & ACCOUNTS",
+      "STOCK & PURCHASE",
+      "REPORTS & MIS",
+      "LIFE RISE"
+    ]
+  },
+  "menu": [
+    {
+      "label": "MAIN",
+      "icon": "⌂",
+      "items": [
+        {
+          "id": "master-control",
+          "icon": "▤",
+          "label": "Master Control Panel",
+          "description": "Authority, approvals, locks and security"
+        },
+        {
+          "id": "home",
+          "icon": "⌂",
+          "label": "Home",
+          "description": "Portal dashboard"
+        },
+        {
+          "id": "tasks",
+          "icon": "☑",
+          "label": "My Tasks",
+          "description": "Assigned work"
+        },
+        {
+          "id": "approvals",
+          "icon": "✍",
+          "label": "Approvals Pending",
+          "description": "Awaiting your sign-off"
+        },
+        {
+          "id": "stores360",
+          "icon": "🏬",
+          "label": "Stores 360",
+          "description": "Store-wise 360° view"
+        },
+        {
+          "id": "data-correction",
+          "icon": "✎",
+          "label": "Data Correction",
+          "description": "Request, approve and track data corrections"
+        }
+      ]
+    },
+    {
+      "label": "BRANCH HOME",
+      "icon": "🏥",
+      "items": [
+        {
+          "id": "bdash",
+          "icon": "📊",
+          "label": "Branch Dashboard",
+          "description": "Live branch performance"
+        },
+        {
+          "id": "conv",
+          "icon": "🎯",
+          "label": "Conversions & Targets",
+          "description": "Target vs achieved"
+        },
+        {
+          "id": "empsale",
+          "icon": "👥",
+          "label": "Employee Sale Master",
+          "description": "Employee-wise sales"
+        },
+        {
+          "id": "salemaster",
+          "icon": "💼",
+          "label": "Sale Master Data",
+          "description": "All invoices"
+        },
+        {
+          "id": "audit",
+          "icon": "🔍",
+          "label": "Audit Reports",
+          "description": "200-point branch audit"
+        },
+        {
+          "id": "documents",
+          "icon": "💼",
+          "label": "Forms And Documents",
+          "description": "Forms"
+        },
+        {
+          "id": "bexp",
+          "icon": "🧾",
+          "label": "Branch Expenditures",
+          "description": "Branch spend"
+        }
+      ]
+    },
+    {
+      "label": "CRM & CALL CENTRE",
+      "icon": "📞",
+      "items": [
+        {
+          "id": "leads",
+          "icon": "◎",
+          "label": "CC Dashboard",
+          "description": "Leads, follow-ups & agent performance"
+        },
+        {
+          "id": "ccvisit",
+          "icon": "📋",
+          "label": "CC Visit Report",
+          "description": "Reports, visits & agent performance"
+        }
+      ]
+    },
+    {
+      "label": "CLIENTS & CLINICAL",
+      "icon": "🩺",
+      "items": [
+        {
+          "id": "cliinfo",
+          "icon": "👤",
+          "label": "Client Info",
+          "description": "360° client file"
+        },
+        {
+          "id": "enrollment-register",
+          "icon": "📋",
+          "label": "Enrollment Register",
+          "description": "Client enrollment register"
+        },
+        {
+          "id": "unjoined",
+          "icon": "⛔",
+          "label": "Unjoined Clients",
+          "description": "Consulted, not joined"
+        },
+        {
+          "id": "appt",
+          "icon": "📅",
+          "label": "Appointments",
+          "description": "Appointment Scheduler"
+        },
+        {
+          "id": "conversions",
+          "icon": "🔄",
+          "label": "Conversions",
+          "description": "P2P, C2C & B2B transfers"
+        },
+        {
+          "id": "service",
+          "icon": "🛠",
+          "label": "Service",
+          "description": "Operations & service module"
+        },
+        {
+          "id": "wlres",
+          "icon": "📈",
+          "label": "WL Results Report",
+          "description": "Weight-loss outcomes"
+        },
+        {
+          "id": "dietfb",
+          "icon": "🥗",
+          "label": "Dietitian Feedback",
+          "description": "Diet compliance"
+        },
+        {
+          "id": "followup",
+          "icon": "⏰",
+          "label": "Follow-ups",
+          "description": "Pending call-backs"
+        },
+        {
+          "id": "knowledge",
+          "icon": "📚",
+          "label": "Knowledge Center",
+          "description": "SOPs & documents"
+        }
+      ]
+    },
+    {
+      "label": "BILLING & ACCOUNTS",
+      "icon": "₹",
+      "items": [
+        {
+          "id": "billing",
+          "icon": "🧾",
+          "label": "Billing & Invoices",
+          "description": "Package billing"
+        },
+        {
+          "id": "accounts",
+          "icon": "🏦",
+          "label": "Accounts Command Centre",
+          "description": "Entry book & cash"
+        },
+        {
+          "id": "pendbal",
+          "icon": "🧮",
+          "label": "Pending Balances",
+          "description": "Branch pending balances report"
+        },
+        {
+          "id": "payables",
+          "icon": "⬅",
+          "label": "Payables",
+          "description": "Vendor dues"
+        },
+        {
+          "id": "receivables",
+          "icon": "➡",
+          "label": "Receivables",
+          "description": "Client dues"
+        },
+        {
+          "id": "gst",
+          "icon": "📑",
+          "label": "GST India",
+          "description": "Returns & filing"
+        },
+        {
+          "id": "assets",
+          "icon": "🏗",
+          "label": "Assets",
+          "description": "Fixed assets"
+        },
+        {
+          "id": "finrep",
+          "icon": "📉",
+          "label": "Financial Reports",
+          "description": "P&L, ledgers"
+        }
+      ]
+    },
+    {
+      "label": "STOCK & PURCHASE",
+      "icon": "📦",
+      "items": [
+        {
+          "id": "stock",
+          "icon": "📦",
+          "label": "Stock",
+          "description": "Item-wise stock"
+        },
+        {
+          "id": "buying",
+          "icon": "🛒",
+          "label": "Buying / Purchase Orders",
+          "description": "PO & GRN"
+        },
+        {
+          "id": "vendors",
+          "icon": "🚚",
+          "label": "Vendors",
+          "description": "Vendor master"
+        },
+        {
+          "id": "pricelist",
+          "icon": "🏷",
+          "label": "Price-List",
+          "description": "Package pricing"
+        }
+      ]
+    },
+    {
+      "label": "HR & PAYROLL",
+      "icon": "🪪",
+      "items": [
+        {
+          "id": "employees",
+          "icon": "🧑‍💼",
+          "label": "HRMS Dashboard",
+          "description": "HR overview & employee management"
+        },
+        {
+          "id": "attend",
+          "icon": "🪪",
+          "label": "Attendance",
+          "description": "Biometric punches"
+        },
+        {
+          "id": "payroll",
+          "icon": "💰",
+          "label": "Payroll",
+          "description": "Salary & incentives"
+        },
+        {
+          "id": "leaves",
+          "icon": "🌴",
+          "label": "Leaves",
+          "description": "Leave register"
+        },
+        {
+          "id": "hrpol",
+          "icon": "📘",
+          "label": "HR Policies",
+          "description": "Documents & SOPs"
+        }
+      ]
+    },
+    {
+      "label": "LIFE RISE",
+      "icon": "🌱",
+      "items": [
+        {
+          "id": "risedash",
+          "icon": "🌱",
+          "label": "RISE Dashboard",
+          "description": "Online vertical"
+        },
+        {
+          "id": "riseprog",
+          "icon": "🎁",
+          "label": "Programs & Packages",
+          "description": "6 hero programs"
+        },
+        {
+          "id": "risewb",
+          "icon": "🎥",
+          "label": "Webinars",
+          "description": "Schedule & history"
+        },
+        {
+          "id": "riseclients",
+          "icon": "👥",
+          "label": "RISE Clients",
+          "description": "Enrolled clients"
+        }
+      ]
+    },
+    {
+      "label": "REPORTS & MIS",
+      "icon": "📊",
+      "items": [
+        {
+          "id": "repmaster",
+          "icon": "🗂",
+          "label": "Report Master",
+          "description": "24 enterprise reports"
+        },
+        {
+          "id": "discountaudit",
+          "icon": "🗂",
+          "label": "Discount Audit Report",
+          "description": "Discount Audit"
+        },
+        {
+          "id": "approvalsreport",
+          "icon": "✅",
+          "label": "Approvals Report",
+          "description": "Approval requests & status"
+        },
+        {
+          "id": "execdash",
+          "icon": "👑",
+          "label": "Executive Dashboard",
+          "description": "CEO / COO view"
+        },
+        {
+          "id": "mis",
+          "icon": "📊",
+          "label": "MD Dashboard",
+          "description": "Charts & leaderboards"
+        },
+        {
+          "id": "clusterhome",
+          "icon": "🧩",
+          "label": "Cluster Dashboard",
+          "description": "Multi-branch rollup"
+        }
+      ]
+    },
+    {
+      "label": "SETTINGS",
+      "icon": "⚙",
+      "items": [
+        {
+          "id": "control",
+          "icon": "⚙",
+          "label": "Control Panel",
+          "description": "Menu & user rights"
+        },
+        {
+          "id": "users",
+          "icon": "🔐",
+          "label": "Users & Roles",
+          "description": "Access management"
+        },
+        {
+          "id": "masters",
+          "icon": "🗃",
+          "label": "Masters",
+          "description": "Branches, clusters, items"
+        },
+        {
+          "id": "auditlog",
+          "icon": "🛡",
+          "label": "System Audit Log",
+          "description": "Every action traced"
+        }
+      ]
+    }
+  ],
+  "children": {
+    "p2p": {
+      "parent": "conversions",
+      "title": "Package Conversion"
+    },
+    "c2c": {
+      "parent": "conversions",
+      "title": "Client Package Transfer"
+    },
+    "b2b": {
+      "parent": "conversions",
+      "title": "Branch Transfer"
+    },
+    "clireg": {
+      "parent": "cliinfo",
+      "title": "Client Registration"
+    }
+  },
+  "tabs": {
+    "leads": [
+      {
+        "id": "dashboard",
+        "label": "CC Dashboard"
+      },
+      {
+        "id": "testing",
+        "label": "Lead Updates"
+      },
+      {
+        "id": "queue",
+        "label": "My Lead Queue"
+      },
+      {
+        "id": "followup",
+        "label": "Lead Follow-Up Form"
+      },
+      {
+        "id": "create",
+        "label": "Create Lead"
+      },
+      {
+        "id": "assign",
+        "label": "Assign Leads"
+      },
+      {
+        "id": "duplicates",
+        "label": "Duplicate Leads"
+      },
+      {
+        "id": "worksheet",
+        "label": "My Worksheet"
+      },
+      {
+        "id": "distribution",
+        "label": "Lead Distribution"
+      },
+      {
+        "id": "tl",
+        "label": "TL Control Panel"
+      },
+      {
+        "id": "reports",
+        "label": "CC Reports"
+      },
+      {
+        "id": "scripts",
+        "label": "Call Scripts"
+      },
+      {
+        "id": "faq",
+        "label": "FAQ / Knowledge Base"
+      },
+      {
+        "id": "treatments",
+        "label": "Treatment Guide"
+      },
+      {
+        "id": "objections",
+        "label": "Objection Handling"
+      },
+      {
+        "id": "branches",
+        "label": "Branch Directory"
+      },
+      {
+        "id": "doctors",
+        "label": "Doctor Directory"
+      },
+      {
+        "id": "invoices",
+        "label": "Invoices / Bills"
+      },
+      {
+        "id": "roster",
+        "label": "CC Roster"
+      },
+      {
+        "id": "appointments",
+        "label": "Create Appointment"
+      },
+      {
+        "id": "live-tv",
+        "label": "CC Live TV"
+      }
+    ],
+    "ccvisit": [
+      {
+        "id": "visits",
+        "label": "CC — BRANCH VISITS REPORT"
+      },
+      {
+        "id": "agents",
+        "label": "AGENT REPORT"
+      },
+      {
+        "id": "marketing",
+        "label": "LEAD & DIGITAL MARKETING REPORT"
+      },
+      {
+        "id": "consultants",
+        "label": "CONSULTANT / MANAGER REPORT"
+      },
+      {
+        "id": "cluster",
+        "label": "CLUSTER REPORT"
+      },
+      {
+        "id": "agent360",
+        "label": "AGENT 360"
+      },
+      {
+        "id": "journey",
+        "label": "LEAD JOURNEY"
+      },
+      {
+        "id": "convox",
+        "label": "ConVox dispositions",
+        "parent": "agents"
+      },
+      {
+        "id": "nofollowup",
+        "label": "No follow-up",
+        "parent": "agents"
+      },
+      {
+        "id": "untouched",
+        "label": "Untouched leads",
+        "parent": "agents"
+      },
+      {
+        "id": "standalone",
+        "label": "Agent 360 — separate sidebar page"
+      }
+    ]
+  }
+}

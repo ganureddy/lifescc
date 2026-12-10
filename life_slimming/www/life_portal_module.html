@@ -1,0 +1,38 @@
+{% extends "templates/base.html" %}
+{% block navbar %}{% endblock %}
+{% block banner %}{% endblock %}
+{% block footer %}{% endblock %}
+{% block style %}<style>body { margin: 0; } {{ module_css }}</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="/assets/life_slimming/css/portal_theme.css">
+{% if module_config.module == "audit" %}
+<link rel="stylesheet" href="/assets/life_slimming/css/portal_audit.css">
+{% endif %}
+<link rel="stylesheet" href="/assets/life_slimming/css/portal_module.css">
+{% endblock %}
+{% block content %}
+<script>document.documentElement.dataset.portalModule = {{ module_config.module | json }};</script>
+<script>frappe.boot = {{ boot | json }}; frappe.sys_defaults = frappe.boot.sysdefaults;</script>
+{{ include_script('frappe-web.bundle.js') }}
+<script>window.lifePortalModule = {{ module_config | json }};</script>
+<script src="/assets/life_slimming/js/portal_config.js"></script>
+<script src="/assets/life_slimming/js/portal_module_loading.js?v={{ module_config.bridge_asset_version }}"></script>
+<script src="/assets/life_slimming/js/portal_module_bridge.js?v={{ module_config.bridge_asset_version }}"></script>
+{{ module_html }}
+{% if module_config.module in ["employees", "attend", "payroll"] %}
+<link rel="stylesheet" href="/assets/life_slimming/css/portal_hrms.css">
+{% endif %}
+{% if module_config.module == "leads" %}
+<script src="/assets/life_slimming/js/cc_notifications.js?v={{ module_config.cc_asset_version }}"></script>
+<script src="/assets/life_slimming/js/convox_cc_bridge.js?v={{ module_config.cc_asset_version }}"></script>
+{% endif %}
+{{ module_scripts }}
+{% if module_config.module in ["employees", "attend", "payroll"] %}
+<script src="/assets/life_slimming/js/portal_hrms.js"></script>
+{% endif %}
+<script>{{ module_javascript }}</script>
+{% if module_config.module == "leads" %}
+<script src="/assets/life_slimming/js/cc_mobile_call_popup.js?v={{ module_config.cc_asset_version }}"></script>
+{% endif %}
+{% endblock %}
+{% block base_scripts %}{% endblock %}
